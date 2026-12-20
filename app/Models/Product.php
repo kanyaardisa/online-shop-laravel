@@ -6,13 +6,15 @@ use Illuminate\Database\Eloquent\Model;
 
 class Product extends Model
 {
-    protected $fillable = [
-        'category_id',
-        'name',
-        'description',
-        'price',
-        'stock'
-    ];
+    //     protected $fillable = [
+    //     'category_id', 
+    //     'name', 
+    //     'description', 
+    //     'price', 
+    //     'stock', 
+    //     'image' 
+    // ];
+    protected $guarded = [];
 
     public function category()
     {

@@ -8,4 +8,5 @@ Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
 
-Route::apiResource('products', ProductController::class);
+// Route::apiResource('products', ProductController::class);
+Route::apiResource('categories', \App\Http\Controllers\CategoryController::class);
